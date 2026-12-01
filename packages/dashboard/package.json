@@ -31,6 +31,6 @@
     "vite": "^7.3.7"
   },
   "dependencies": {
-    "chart.js": "^4.6.1"
+    "chart.js": "^4.6.2"
   }
 }
